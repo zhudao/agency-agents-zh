@@ -76,21 +76,6 @@
 
 <table>
 <tr>
-<td width="25%">
-  <a href="https://go.apimart.ai/gh-agency-agents-zh">
-    <img src="assets/sponsor-apimart.jpeg" alt="APIMart — 專注 AI 圖片/影片生成的低價 API 平臺，GPT-Image-2 低至 $0.006/張，圖片與影片共用一套非同步 API" width="100%">
-  </a>
-</td>
-<td width="75%" valign="middle">
-
-感謝 [APIMart](https://go.apimart.ai/gh-agency-agents-zh) 贊助了本專案！APIMart 是專注 AI 圖片/影片生成的低價 API 平臺，GPT-Image-2 低至 $0.006/張，1 美元可出圖 160+ 張。圖片、影片共用一套非同步 API，提交任務拿 ID、輪詢或回撥取結果，跑批萬張不超時、換模型不改程式碼。按量付費、無月費。🎁 **透過[此連結](https://go.apimart.ai/gh-agency-agents-zh)註冊即可開用！**
-
-</td>
-</tr>
-</table>
-
-<table>
-<tr>
 <td width="25%" align="center" valign="middle">
   <a href="https://www.ucloud.cn/site/active/astraflow-credit?cps_code=ASUZ5FRlJfFEoXQDPQAv8v&ytag=geo_waituo_agencyagentszh">
     <img src="assets/sponsor-astraflow.png" alt="星圖 AstraFlow — 影片模型一站式呼叫，200+ 大模型一鍵接入" width="100">
@@ -133,6 +118,21 @@
 <td width="75%" valign="middle">
 
 感謝 [北辰 API](https://beichenapi.com/register?aff=RM34GKKSY7EC) 贊助本專案！北辰 API 提供穩定、高效的多模型 API 聚合服務，支援 DeepSeek、GPT-6.1、Gemini 4A / 4C、Kimi K3.1 Pro 等主流模型，適用於 AI 程式設計、Agent 開發及多模型呼叫場景。平臺目前已上線 Kimi K3.1 Pro、GPT-6.1 Terra、Gemini 4A / 4C，並提供自建 Gemini / GPT / DS 號池，接入便捷，適合開發者與團隊使用。🎁 透過[此連結註冊](https://beichenapi.com/register?aff=RM34GKKSY7EC)即可了解更多服務資訊。
+
+</td>
+</tr>
+</table>
+
+<table>
+<tr>
+<td width="25%" align="center" valign="middle">
+  <a href="https://console.x6.ai/register?code=LYdU2794">
+    <img src="assets/sponsor-x6ai.jpg" alt="x6.ai" width="100" height="100">
+  </a>
+</td>
+<td width="75%" valign="middle">
+
+感謝 [x6.ai](https://console.x6.ai/register?code=LYdU2794) 贊助本專案！一個 Key 直連 Claude、GPT、Gemini、Grok 及中國大陸主流模型等 100+ 模型，快取命中率至少 91%。用戶端一鍵下載登入，免設定，會員每月 5 美元起，支援支付寶、Visa、萬事達卡。🎁 **透過[專屬連結](https://console.x6.ai/register?code=LYdU2794)註冊，即贈 8 折、9 折優惠券。**
 
 </td>
 </tr>
