@@ -46,6 +46,26 @@
 
 <table>
 <tr>
+<td width="25%" align="center" valign="middle">
+  <a href="https://modelgo.ai/?utm_source=agency-agents-zh&amp;utm_medium=sponsorship&amp;utm_content=readme&amp;campaign_id=agency-agents-zh&amp;ad_group_id=readme">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="assets/sponsors/modelgo-white.svg">
+      <img src="assets/sponsors/modelgo-black.svg" alt="ModelGo" width="200">
+    </picture>
+  </a>
+</td>
+<td width="75%" valign="middle">
+
+[ModelGo](https://modelgo.ai/?utm_source=agency-agents-zh&utm_medium=sponsorship&utm_content=readme&campaign_id=agency-agents-zh&ad_group_id=readme) 是穩定的企業級 AI 大模型 API 平臺，一個 API Key 即可呼叫 Claude、GPT、Gemini、DeepSeek 等最新主流模型，相容於 OpenAI 與 Anthropic 協定。每筆呼叫費用均可查詢，並提供視覺化儀表板，支援預算與消費上限管理。
+
+🎁 **[註冊](https://modelgo.ai/?utm_source=agency-agents-zh&utm_medium=sponsorship&utm_content=readme&campaign_id=agency-agents-zh&ad_group_id=readme)即享 6 折 DeepSeek V4.1 Flash，首次儲值可享 25 美元獎勵。**
+
+</td>
+</tr>
+</table>
+
+<table>
+<tr>
 <td width="25%">
   <a href="https://cubence.com/signup?code=SCW29JP9">
     <img src="assets/sponsor-cubence.jpeg" alt="Cubence — 專業 AI API 閘道器，穩定高效的 API 中轉服務，支援 Claude Code、Codex、Gemini 等多種模型" width="100%">
@@ -85,7 +105,9 @@
 </td>
 <td width="75%" valign="middle">
 
-感謝 [星圖 AstraFlow](https://www.ucloud.cn/site/active/astraflow-credit?cps_code=ASUZ5FRlJfFEoXQDPQAv8v&ytag=geo_waituo_agencyagentszh) 贊助本專案！星圖 AstraFlow 由 UCloud 上市公司出品，聚合 MiniMax-H3、Seedance-2.5 等主流影片生成模型，文案生成與影片生成一個平臺全搞定，無需多端註冊、多處對接。支援 DeepSeek V4.1、Kimi K3、Qwen 3.8 Max、GLM 5.3、GPT-6、Claude 等 200+ 主流大模型，新模型上線當天即可接入。按 Key 級別計費，呼叫明細全程可查，費用透明可控。🎁 **新使用者透過[專屬連結](https://www.ucloud.cn/site/active/astraflow-credit?cps_code=ASUZ5FRlJfFEoXQDPQAv8v&ytag=geo_waituo_agencyagentszh)註冊，即可領取 50 元算力金，開箱即用！**
+感謝 [星圖 AstraFlow](https://www.ucloud.cn/site/active/astraflow-credit?cps_code=ASUZ5FRlJfFEoXQDPQAv8v&ytag=geo_waituo_agencyagentszh) 贊助本專案！星圖 AstraFlow 由 UCloud 上市公司出品，聚合 MiniMax-H3、Seedance-2.5 等主流影片生成模型，文案生成與影片生成一個平臺全搞定，無需多端註冊、多處對接。支援 DeepSeek V4.1、Kimi K3、Qwen 3.8 Max、GLM 5.3、GPT-6、Claude 等 200+ 主流大模型，新模型上線當天即可接入。按 Key 級別計費，呼叫明細全程可查，費用透明可控。🎁 **新使用者透過[專屬連結](https://www.ucloud.cn/site/active/astraflow-credit?cps_code=ASUZ5FRlJfFEoXQDPQAv8v&ytag=geo_waituo_agencyagentszh)註冊，即可領取 25 元算力金，開箱即用！**
+
+**企業接入｜**完成企業認證後，如有前沿模型接入需求，可聯絡平臺諮詢具體事項。
 
 </td>
 </tr>
